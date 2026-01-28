@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Initial state</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #2b2d30;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+      .game {
+        display: flex;
+        gap: 20px;
+      }
+      .game-board {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .status {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+        font-weight: bold;
+        color: #ffd700; /* Green */
+      }
+      .board-row {
+        display: flex;
+      }
+      .square {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid #333;
+        background-color: #fff;
+        cursor: pointer;
+        color: #1a1a1a;
+        margin: -1px;
+      }
+      .game-info {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-left: 24px;
+        color: #66b3ff;
+      }
+      .game-info ol {
+        padding-left: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .game-info button {
+        padding: 5px 10px;
+        font-size: 1rem;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="game">
+        <div class="game-board">
+          <div class="status status-winner">Next player: X</div>
+          <div class="board-row">
+            <button class="square"></button>
+            <button class="square"></button>
+            <button class="square"></button>
+          </div>
+          <div class="board-row">
+            <button class="square"></button>
+            <button class="square"></button>
+            <button class="square"></button>
+          </div>
+          <div class="board-row">
+            <button class="square"></button>
+            <button class="square"></button>
+            <button class="square"></button>
+          </div>
+          <div class="reset-wrapper">
+            <button>Reset</button>
+          </div>
+        </div>
+        <div class="game-info">
+          <div>History</div>
+          <ol>
+            <li><button>Go to game start</button></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
